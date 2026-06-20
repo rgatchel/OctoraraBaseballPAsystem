@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Little League PA</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>⚾ Little League PA System</h1>
+
+<div class="section">
+<h2>Walk Up Songs</h2>
+
+<button onclick="playSound('sounds/Walkout1.mp3')">
+Player 1
+</button>
+
+<button onclick="playSound('sounds/Walkout2.mp3')">
+Player 2
+</button>
+
+<button onclick="playSound('sounds/Walkout3.mp3')">
+Player 3
+</button>
+
+<button onclick="playSound('sounds/Walkout4.mp3')">
+Player 4
+</button>
+
+<button onclick="playSound('sounds/Walkout5.mp3')">
+Player 5
+</button>
+
+<button onclick="playSound('sounds/Walkout6.mp3')">
+Player 6
+</button>
+
+<button onclick="playSound('sounds/Walkout7.mp3')">
+Player 7
+</button>
+
+<button onclick="playSound('sounds/Walkout8.mp3')">
+Player 8
+</button>
+
+<button onclick="playSound('sounds/Walkout9.mp3')">
+Player 9
+</button>
+
+<button onclick="playSound('sounds/Walkout10.mp3')">
+Player 10
+</button>
+
+<button onclick="playSound('sounds/Walkout11.mp3')">
+Player 11
+</button>
+
+<button onclick="playSound('sounds/Walkout12.mp3')">
+Player 12
+</button>
+
+<button onclick="playSound('sounds/Walkout13.mp3')">
+Player 13
+</button>
+
+<button onclick="playSound('sounds/Walkout14.mp3')">
+Player 14
+</button>
+
+<button onclick="playSound('sounds/Walkout15.mp3')">
+Player 15
+</button>
+
+<button onclick="playSound('sounds/Walkout16.mp3')">
+Player 16
+</button>
+
+<button onclick="playSound('sounds/Walkout17.mp3')">
+Player 17
+</button>
+
+<button onclick="playSound('sounds/Walkout18.mp3')">
+Player 18
+</button>
+
+<button onclick="playSound('sounds/Walkout19.mp3')">
+Player 19
+</button>
+
+<button onclick="playSound('sounds/Walkout20.mp3')">
+Player 20
+</button>
+
+<button onclick="playSound('sounds/Walkout21.mp3')">
+Player 21
+</button>
+
+<button onclick="playSound('sounds/Walkout22.mp3')">
+Player 22
+</button>
+
+<button onclick="playSound('sounds/Walkout23.mp3')">
+Player 23
+</button>
+
+<button onclick="playSound('sounds/Walkout24.mp3')">
+Player 24
+</button>
+
+<button onclick="playSound('sounds/Walkout25.mp3')">
+Player 25
+</button>
+
+<button onclick="playSound('sounds/Walkout26.mp3')">
+Player 26
+</button>
+
+
+</div>
+
+
+<div class="section">
+<h2>Announcements</h2>
+
+<button onclick="playSound('sounds/Announcements/startwithstand.mp3')">
+Pre Game Announcements if Concession Stand is open
+</button>
+
+<button onclick="playSound('sounds/Announcements/startnostand.mp3')">
+Pre Game Announcements if Concession Stand is closed
+</button>
+
+<button onclick="playSound('sounds/Announcements/volunteer.mp3')">
+Volunteers Needed
+</button>
+
+<button onclick="playSound('sounds/Announcements/endofgame')">
+End of Game Announcements
+</button>
+
+
+</div>
+
+<div class="section">
+<h2>Sponsors</h2>
+
+<button onclick="playSound('sounds/Promos/worth.mp3')">
+Worth Auto Sales
+</button>
+
+<button onclick="playSound('sounds/Promos/grandslam.mp3')">
+Grand Slam Sponsors
+</button>
+
+<button onclick="playSound('sounds/Promos/concessionstand.mp3')">
+Concession Stand if open
+</button>
+
+</div>
+
+
+<audio id="audioPlayer"></audio>
+
+
+<script>
+
+function playSound(file){
+
+let audio=document.getElementById("audioPlayer");
+
+audio.src=file;
+
+audio.play();
+
+}
+
+</script>
+
+
+</body>
+</html>
